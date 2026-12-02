@@ -2,7 +2,7 @@
 layout: page
 permalink: /research/
 title: research
-description: Research projects in optimization, statistics, and machine learning theory.
+description: Research in stochastic optimization and statistical modeling, and a survey on matrix sensing.
 nav: true
 nav_order: 1
 ---
@@ -11,32 +11,36 @@ nav_order: 1
 
 *Master's Thesis Research, Johns Hopkins University · Mar. 2026–Present*
 
-Supervised by [Prof. Mateo Díaz](https://mateodd25.github.io/) (University of Chicago) and [Prof. Liwei Jiang](https://liwei-jiang97.github.io/) (Purdue University).
+[Master Thesis (PDF)]({{ '/assets/pdf/yangfan_jhu_thesis.pdf' | relative_url }})
 
-I study finite-sample statistical guarantees for decision-dependent stochastic optimization, where decisions influence the distribution of subsequent observations. The project asks how accurately an equilibrium can be estimated from finitely many samples, what the corresponding local minimax benchmark is, and whether an efficient stochastic optimization method can attain it.
+Supervised by [Mateo Díaz](https://mateodd25.github.io/) (University of Chicago) and [Liwei Jiang](https://liwei-jiang97.github.io/) (Purdue University).
 
----
+I developed a new stochastic approximation algorithm for estimating equilibrium points when decisions affect the distribution of future observations. I proved a finite-sample upper bound on the mean squared error that matches the asymptotic benchmark once the sample size exceeds an explicit threshold. I am investigating matching local minimax lower bounds to characterize the statistical optimality of the algorithm.
 
-## Anytime-Valid Bounds for Clipped Gradient Descent
+## Anytime-Valid Bounds for Clipped Stochastic Gradient Descent
 
 *Research Assistant, Johns Hopkins University · Jan. 2026–Apr. 2026*
 
-Supervised by [Prof. Mateo Díaz](https://mateodd25.github.io/) (University of Chicago).
+Supervised by [Mateo Díaz](https://mateodd25.github.io/) (University of Chicago).
 
-I study time-uniform, high-probability convergence guarantees for stochastic gradient methods. The analysis covers convex, nonconvex, and quadratic-growth settings and uses martingale concentration and mixture-based arguments. I also analyze clipped stochastic gradient descent under stochastic noise assumptions.
-
----
+I reviewed the literature on anytime-valid high-probability bounds for stochastic gradient descent and its clipped variant. I am analyzing time-uniform bounds for stochastic gradient methods in convex, nonconvex, and quadratic-growth settings, as well as bounds for clipped stochastic gradient descent under assumptions on gradient noise.
 
 ## Diffusion MRI-Based Microstructural Modeling for Chronic Ischemic Stroke Data
 
 *Research Assistant, Shenzhen Research Institute of Big Data · Jul. 2024–Sep. 2025*
 
-Supervised by [Prof. Xiang Wan](https://www.sribd.cn/en/teacher/28).
+Supervised by [Xiang Wan](https://www.sribd.cn/en/teacher/28).
 
-I formulated and implemented biophysical diffusion MRI models for estimating latent cellular microstructure, developed numerical model-fitting and parameter-estimation procedures, and conducted longitudinal statistical and imaging–clinical–proteomic association analyses.
+I developed diffusion MRI models and numerical estimation methods to recover cellular microstructural parameters from noisy imaging data. I performed longitudinal statistical analyses and examined correlations between the estimated microstructural biomarkers, clinical outcomes, and proteomic measurements.
 
-*Manuscript submitted to [Stroke](https://www.ahajournals.org/journal/str); under review.*
+*Manuscript under revision at [Stroke](https://www.ahajournals.org/journal/str).*
 
-### Multimodal Medical Image Segmentation with Deep Learning
+## Course Project
 
-I modified the U-Mamba architecture to improve long-range dependency modeling, integrated medical text annotations with imaging features for multimodal segmentation, and evaluated the resulting model relative to the LViT baseline.
+### Matrix Sensing: From Convex Relaxations to Nonconvex Optimization <a href="https://github.com/Yangfan-SUN/Matrix-Sensing" aria-label="Matrix Sensing on GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a>
+
+*Mathematics of Data Science, Johns Hopkins University · Fall 2025*
+
+Instructor: [Mateo Díaz](https://mateodd25.github.io/).
+
+I wrote a survey comparing nuclear norm minimization and nonconvex factorization for recovering low-rank matrices from linear measurements. The survey presents an exact recovery proof for nuclear norm minimization under a restricted isometry condition and explains how first- and second-order optimality conditions rule out spurious local minima in the factorized problem.

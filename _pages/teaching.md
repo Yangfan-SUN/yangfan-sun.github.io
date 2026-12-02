@@ -7,11 +7,10 @@ nav: true
 nav_order: 3
 ---
 
-## Johns Hopkins University
+## Nonlinear Optimization I
 
-**Teaching Assistant — Nonlinear Optimization I (PhD-level)**  
-*Fall 2026*
+*Teaching Assistant, Johns Hopkins University · Fall 2026*
 
-Instructor: [Prof. Shiqian Ma](https://shiqianma.github.io/).
+Instructor: [Shiqian Ma](https://shiqianma.github.io/).
 
-I assist with student questions, grading, and course support for a graduate course covering first- and second-order methods for nonlinear optimization.
+I answer students' questions, grade coursework, and support instruction for this PhD-level course in nonlinear optimization.

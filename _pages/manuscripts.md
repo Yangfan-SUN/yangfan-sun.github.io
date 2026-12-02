@@ -7,9 +7,14 @@ nav: true
 nav_order: 2
 ---
 
-## Under review
+## Master's Thesis
 
-**Diffusion MRI-Based Microstructural Modeling for Chronic Ischemic Stroke Data.**  
-Manuscript submitted to [*Stroke*](https://www.ahajournals.org/journal/str); under review.
+**Nonasymptotic Local Minimax Bounds for Decision-Dependent Stochastic Optimization.**
 
-The manuscript is not linked publicly while it is under review.
+[Master Thesis (PDF)]({{ '/assets/pdf/yangfan_jhu_thesis.pdf' | relative_url }})
+
+## Under revision
+
+**Diffusion MRI-Based Microstructural Modeling for Chronic Ischemic Stroke Data.**
+
+Manuscript under revision at [*Stroke*](https://www.ahajournals.org/journal/str).
