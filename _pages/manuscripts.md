@@ -17,6 +17,6 @@ Planned submission to *Mathematical Programming* in spring 2027.
 
 ## Under revision
 
-**Diffusion MRI-Based Microstructural Modeling for Chronic Ischemic Stroke Data.**
+**Diffusion MRI-Derived Microstructural Biomarkers for Monitoring Intranasal hNSC Therapy in Chronic Ischemic Stroke.**
 
 Manuscript under revision at [*Stroke*](https://www.ahajournals.org/journal/str).

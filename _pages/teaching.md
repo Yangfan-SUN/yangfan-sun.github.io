@@ -13,4 +13,5 @@ nav_order: 3
 
 Instructor: [Shiqian Ma](https://shiqianma.github.io/).
 
-I answer students' questions, grade coursework, and support instruction for this PhD-level course in nonlinear optimization.
+I assist with students' questions, grading, and course support for a course covering modern topics of nonlinear
+optimization.

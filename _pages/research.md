@@ -2,7 +2,7 @@
 layout: page
 permalink: /research/
 title: research
-description: Research in stochastic optimization and statistical modeling, and a survey on matrix sensing.
+description:
 nav: true
 nav_order: 1
 ---
