@@ -7,7 +7,7 @@ profile:
   align: right
   image: photo2.jpg
   image_circular: false
-  more_info: 'ysun228 &lt; at &gt; jh &lt; dot &gt; edu'
+  more_info: 'email: ysun228 &lt; at &gt; jh &lt; dot &gt; edu'
 
 selected_papers: false
 social: true
