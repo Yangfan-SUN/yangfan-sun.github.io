@@ -5,7 +5,7 @@ permalink: /
 
 profile:
   align: right
-  image: yangfan-sun-portrait.jpg
+  image: photo2.jpg
   image_circular: false
 
 selected_papers: false

@@ -2,7 +2,6 @@
 layout: page
 permalink: /manuscripts/
 title: manuscripts
-description: Manuscripts and scholarly work.
 nav: true
 nav_order: 2
 ---
