@@ -13,6 +13,8 @@ nav_order: 1
 
 [Master Thesis (PDF)]({{ '/assets/pdf/yangfan_jhu_thesis.pdf' | relative_url }})
 
+Planned submission to *Mathematical Programming* in spring 2027.
+
 Supervised by [Mateo Díaz](https://mateodd25.github.io/) (University of Chicago) and [Liwei Jiang](https://liwei-jiang97.github.io/) (Purdue University).
 
 I developed a new stochastic approximation algorithm for estimating equilibrium points when decisions affect the distribution of future observations. I proved a finite-sample upper bound on the mean squared error that matches the asymptotic benchmark once the sample size exceeds an explicit threshold. I am investigating matching local minimax lower bounds to characterize the statistical optimality of the algorithm.

@@ -13,6 +13,8 @@ nav_order: 2
 
 [Master Thesis (PDF)]({{ '/assets/pdf/yangfan_jhu_thesis.pdf' | relative_url }})
 
+Planned submission to *Mathematical Programming* in spring 2027.
+
 ## Under revision
 
 **Diffusion MRI-Based Microstructural Modeling for Chronic Ischemic Stroke Data.**
