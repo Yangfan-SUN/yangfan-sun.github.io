@@ -10,9 +10,7 @@ nav_order: 2
 
 **Nonasymptotic Local Minimax Bounds for Decision-Dependent Stochastic Optimization.**
 
-[Master Thesis (PDF)]({{ '/assets/pdf/yangfan_jhu_thesis.pdf' | relative_url }})
-
-This is a draft. I’m still revising it.
+[Master Thesis (PDF)]({{ '/assets/pdf/yangfan_jhu_thesis.pdf' | relative_url }}) · This is a draft. I’m still revising it.
 
 Planned submission to *Mathematical Programming* in spring 2027.
 

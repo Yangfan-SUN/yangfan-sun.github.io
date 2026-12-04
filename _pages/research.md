@@ -10,9 +10,7 @@ nav_order: 1
 
 *Master's Thesis Research, Johns Hopkins University · Mar. 2026–Present*
 
-[Master Thesis (PDF)]({{ '/assets/pdf/yangfan_jhu_thesis.pdf' | relative_url }})
-
-This is a draft. I’m still revising it.
+[Master Thesis (PDF)]({{ '/assets/pdf/yangfan_jhu_thesis.pdf' | relative_url }}) · This is a draft. I’m still revising it.
 
 Planned submission to *Mathematical Programming* in spring 2027.
 
