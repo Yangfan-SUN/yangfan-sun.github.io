@@ -1,8 +1,11 @@
+{% comment %}Keep navigation on the same build when a previous page is cached.{% endcomment %}
+{% assign navigation_version = site.time | date: '%s' | prepend: '?v=' %}
+{% assign home_url = '/' | relative_url | append: navigation_version %}
 <header>
   <!-- Nav Bar -->
   <nav id="navbar" class="navbar navbar-light navbar-expand-sm {% if site.navbar_fixed %}fixed-top{% else %}sticky-top{% endif %}" role="navigation">
     <div class="container">
-      <a class="navbar-brand title font-weight-lighter" href="{{ site.baseurl }}/">
+      <a class="navbar-brand title font-weight-lighter" href="{{ home_url }}">
         {% if site.title == 'blank' %}
           {% if site.first_name %}
             <span class="font-weight-bold">{{- site.first_name -}}</span>
@@ -35,7 +38,7 @@
           {% endfor %}
 
           <li class="nav-item {% if page.permalink == '/' %}active{% endif %}">
-            <a class="nav-link" href="{{ '/' | relative_url }}">
+            <a class="nav-link" href="{{ home_url }}">
               {{- about_title }}
               {% if page.permalink == '/' %}
                 <span class="sr-only">(current)</span>
@@ -75,7 +78,7 @@
                       {% else %}
                         <a
                           class="dropdown-item {% if child.title == page.title %}active{% endif %}"
-                          href="{% if child.permalink contains '://' %}{{ child.permalink }}{% else %}{{ child.permalink | relative_url }}{% endif %}"
+                          href="{% if child.permalink contains '://' %}{{ child.permalink }}{% else %}{{ child.permalink | relative_url | append: navigation_version }}{% endif %}"
                         >
                           {{- child.title -}}
                         </a>
@@ -89,11 +92,11 @@
                   {%- if p.permalink contains '://' -%}
                     {%- assign url = p.permalink -%}
                   {%- elsif p.permalink contains '/blog/' -%}
-                    {%- assign url = '/blog/' -%}
+                    {%- assign url = '/blog/' | relative_url | append: navigation_version -%}
                   {%- else -%}
-                    {%- assign url = p.url -%}
+                    {%- assign url = p.url | relative_url | append: navigation_version -%}
                   {%- endif %}
-                  <a class="nav-link" href="{{ url | relative_url }}">
+                  <a class="nav-link" href="{{ url }}">
                     {{- p.title }}
                     {% if page.url contains p.url %}
                       <span class="sr-only">(current)</span>
