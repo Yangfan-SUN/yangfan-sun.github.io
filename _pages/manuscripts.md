@@ -12,6 +12,8 @@ nav_order: 2
 
 [Master Thesis (PDF)]({{ '/assets/pdf/yangfan_jhu_thesis.pdf' | relative_url }})
 
+This is a draft. I’m still revising it.
+
 Planned submission to *Mathematical Programming* in spring 2027.
 
 ## Under revision

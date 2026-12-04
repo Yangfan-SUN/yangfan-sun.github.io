@@ -12,6 +12,8 @@ nav_order: 1
 
 [Master Thesis (PDF)]({{ '/assets/pdf/yangfan_jhu_thesis.pdf' | relative_url }})
 
+This is a draft. I’m still revising it.
+
 Planned submission to *Mathematical Programming* in spring 2027.
 
 Supervised by [Mateo Díaz](https://mateodd25.github.io/) (University of Chicago) and [Liwei Jiang](https://liwei-jiang97.github.io/) (Purdue University).
