@@ -6,8 +6,7 @@ title: blank
 first_name: Yangfan
 middle_name:
 last_name: Sun
-contact_note: >
-  The best way to reach me is by email.
+contact_note: ""
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
   Academic homepage of Yangfan Sun, an M.S.E. student in Applied Mathematics and Statistics at Johns Hopkins University.
 footer_text: >

@@ -1,7 +1,7 @@
 ---
 layout: page
 permalink: /manuscripts/
-title: manuscripts
+title: Manuscripts
 nav: true
 nav_order: 2
 ---
