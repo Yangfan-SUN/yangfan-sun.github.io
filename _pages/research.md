@@ -10,7 +10,7 @@ nav_order: 1
 
 *Master's Thesis Research, Johns Hopkins University · Mar. 2026–Present*
 
-[Master Thesis (PDF)]({{ '/assets/pdf/yangfan_jhu_thesis.pdf' | relative_url }}) — The thesis presents part of this project and establishes a finite-sample upper bound on the proposed algorithm’s mean squared error.
+[Master Thesis (PDF)]({{ '/assets/pdf/yangfan_jhu_thesis.pdf' | relative_url }}) — The thesis presents part of this project and establishes a finite-sample upper bound.
 
 Planned submission to *[Mathematical Programming](https://link.springer.com/journal/10107)* in spring 2027.
 

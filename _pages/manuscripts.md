@@ -12,7 +12,7 @@ nav_order: 2
 
 [Master Thesis (PDF)]({{ '/assets/pdf/yangfan_jhu_thesis.pdf' | relative_url }})
 
-An extended version of this work is in development, with submission to *[Mathematical Programming](https://link.springer.com/journal/10107)* planned for spring 2027.
+An extended version of this work is in development, and targeted for *[Mathematical Programming](https://link.springer.com/journal/10107)*.
 
 ## Under revision
 
